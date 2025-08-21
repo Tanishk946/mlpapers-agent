@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+sqlite-utils
+feedparser
+sse-starlette
+openai
