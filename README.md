@@ -87,7 +87,7 @@ export MLPAPERS_LLM_PROVIDER=openai
 export MLPAPERS_OPENAI_API_KEY=sk-your-key-here
 export MLPAPERS_OPENAI_MODEL=gpt-4o-mini   # or gpt-4, gpt-3.5-turbo, etc.
 python scripts/run_ml_watch.py
-
+```
 ---
 
 ## Why is this project important?
